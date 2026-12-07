@@ -1,0 +1,1 @@
+import {SettingsManager} from "@/components/settings-manager";import {requireSession} from "@/lib/session";export default async function Page(){const s=await requireSession();return <SettingsManager user={{name:s.user.name,email:s.user.email}}/>}

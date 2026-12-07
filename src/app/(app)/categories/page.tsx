@@ -1,0 +1,1 @@
+import {CategoriesManager} from "@/components/categories-manager";export default function Page(){return <CategoriesManager/>}
